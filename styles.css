@@ -1,8 +1,8 @@
 :root{
-  --bg:#f7f7f8;
+  --bg:#f1ece0;    /* actualizado */
   --card:#ffffff;
   --accent:#ff5a5f;
-  --text:#222;
+  --text:#272e3b;  /* actualizado */
   --muted:#666;
   --radius:10px;
 }
@@ -22,7 +22,17 @@ body{
   align-items:center;
   margin-bottom:20px;
 }
-.site-header h1{margin:0;font-size:1.4rem}
+.brand{
+  display:flex;
+  align-items:center;
+  gap:12px;
+}
+.site-logo{
+  height:56px;
+  width:auto;
+  display:block;
+}
+.site-header h1{margin:0;font-size:1.2rem;color:var(--text)}
 .cart-btn{
   background:var(--accent);
   color:white;
@@ -66,7 +76,7 @@ body{
 .thumb:hover{opacity:1}
 .thumb.active{border-color:var(--accent);opacity:1}
 
-.product h2{margin:8px 0 6px;font-size:1.05rem}
+.product h2{margin:8px 0 6px;font-size:1.05rem;color:var(--text)}
 .price{color:var(--accent);font-weight:700;margin:0}
 .desc{color:var(--muted);font-size:0.95rem;margin-bottom:8px}
 
