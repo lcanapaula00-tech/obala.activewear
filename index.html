@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Obala Activewear — Productos</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <h1>Obala Activewear</h1>
+    <button id="cart-toggle" class="cart-btn">Carrito (<span id="cart-count">0</span>)</button>
+  </header>
+
+  <main class="products-grid">
+    <!-- Producto 1: Pink Set (usa images/pink1.jpg y images/pink2.jpg) -->
+    <article class="product" data-id="1" data-name="Pink Set" data-price="950.00" data-images='["images/pink1.jpg","images/pink2.jpg"]'>
+      <div class="media">
+        <img class="main-img" src="images/pink1.jpg" alt="Pink Set">
+        <div class="thumbs">
+          <img class="thumb" src="images/pink1.jpg" alt="Pink Set 1" data-src="images/pink1.jpg">
+          <img class="thumb" src="images/pink2.jpg" alt="Pink Set 2" data-src="images/pink2.jpg">
+        </div>
+      </div>
+      <h2>Pink Set</h2>
+      <p class="price">$950.00</p>
+      <p class="desc">Conjunto cómodo y elástico — ideal para entrenamiento y día a día.</p>
+
+      <label for="size-1">Talla:</label>
+      <select id="size-1" class="size-select">
+        <option value="XS">XS</option>
+        <option value="S" selected>S</option>
+        <option value="M">M</option>
+        <option value="L">L</option>
+      </select>
+
+      <button class="add-to-cart">Añadir al carrito</button>
+    </article>
+
+    <!-- Producto 2: Cherry Set (usa images/cherry1.jpg y images/cherry2.jpg) -->
+    <article class="product" data-id="2" data-name="Cherry Set" data-price="950.00" data-images='["images/cherry1.jpg","images/cherry2.jpg"]'>
+      <div class="media">
+        <img class="main-img" src="images/cherry1.jpg" alt="Cherry Set">
+        <div class="thumbs">
+          <img class="thumb" src="images/cherry1.jpg" alt="Cherry Set 1" data-src="images/cherry1.jpg">
+          <img class="thumb" src="images/cherry2.jpg" alt="Cherry Set 2" data-src="images/cherry2.jpg">
+        </div>
+      </div>
+      <h2>Cherry Set</h2>
+      <p class="price">$950.00</p>
+      <p class="desc">Conjunto con buena sujeción y diseño deportivo.</p>
+
+      <label for="size-2">Talla:</label>
+      <select id="size-2" class="size-select">
+        <option value="XS">XS</option>
+        <option value="S" selected>S</option>
+        <option value="M">M</option>
+        <option value="L">L</option>
+      </select>
+
+      <button class="add-to-cart">Añadir al carrito</button>
+    </article>
+  </main>
+
+  <aside id="cart-panel" class="cart-panel hidden">
+    <h3>Tu carrito</h3>
+    <ul id="cart-items"></ul>
+    <div class="cart-footer">
+      <strong>Total: $<span id="cart-total">0.00</span></strong>
+      <button id="checkout-btn" class="checkout">Comprar</button>
+      <button id="close-cart" class="close">Cerrar</button>
+    </div>
+  </aside>
+
+  <script src="script.js"></script>
+</body>
+</html>
